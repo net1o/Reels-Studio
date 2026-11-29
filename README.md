@@ -1,4 +1,4 @@
-# Reel Studio Kit — upgraded local edition
+# Reel Studio Kit — Upgraded
 
 A local-first starter for turning a short narration script and your visuals into a vertical MP4.
 
